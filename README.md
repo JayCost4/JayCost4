@@ -1,3 +1,4 @@
+
 ## What I do
 
 I build modern front-end interfaces and full-stack applications using JavaScript, TypeScript, and Node.js. My current focus is strengthening my backend knowledge, exploring database architecture, building REST APIs, and improving my software engineering practices.
@@ -15,12 +16,12 @@ Based in Aracaju, Brazil. I contribute to open-source and community projects, in
 
 | Area | What I am learning and building | Tools |
 | --- | --- | --- |
-| <img src="https://cdn.simpleicons.org/claude/D97757" width="14" height="14" alt="Claude Code" /> **AI Development** | Spec-driven workflows, custom agent skills, lifecycle hooks, and AI-assisted code review | Claude Code · Gemini |
-| <img src="https://cdn.simpleicons.org/react/61DAFB" width="14" height="14" alt="React" /> **Front-end** | Responsive interfaces, reusable components, accessibility, and modern web development | JavaScript · React · HTML5 · CSS3 |
-| <img src="https://cdn.simpleicons.org/typescript/3178C6" width="14" height="14" alt="TypeScript" /> **Backend** | REST APIs, server-side development, and relational database modeling | TypeScript · Node.js · Express · PostgreSQL |
-| <img src="https://cdn.simpleicons.org/postman/FF6C37" width="14" height="14" alt="Postman" /> **API & Testing** | API testing, automated tests, debugging, and application reliability | Postman · Jest |
-| <img src="https://cdn.simpleicons.org/git/F05032" width="14" height="14" alt="Git" /> **Engineering** | Version control, pull requests, collaborative workflows, and CI/CD fundamentals | Git · GitHub · GitHub Actions |
+| **AI Development** | Spec-driven workflows, custom agent skills, lifecycle hooks, and AI-assisted code review | Claude Code · Gemini |
+| **Front-end** | Responsive interfaces, reusable components, accessibility, and modern web development | JavaScript · React · HTML5 · CSS3 |
+| **Backend** | REST APIs, server-side development, and relational database modeling | TypeScript · Node.js · Express · PostgreSQL |
+| **API & Testing** | API testing, automated tests, debugging, and application reliability | Postman · Jest |
+| **Engineering** | Version control, pull requests, collaborative workflows, and CI/CD fundamentals | Git · GitHub · GitHub Actions |
 
 ## Links
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaycosta18/)</Writing
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaycosta18/)
