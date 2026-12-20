@@ -1,21 +1,22 @@
-# 💫 About Me:
-About Me:<br>🛠️ I’m currently working on:<br>Front-end projects and small systems using JavaScript/React.<br><br>🤝 I’m looking to collaborate on:<br>Creative ideas, open source, and projects that mix design + coding.<br><br>🙌 I’m looking for help with:<br>Best practices in code architecture and API integration.<br><br>🌱 I’m currently learning:<br>Node.js, databases, and a bit of DevOps.<br><br>💬 Ask me about:<br>Games, technology, psychology, and indie music.<br><br>
+## What I do
 
+I build front-end interfaces and small full-stack systems with JavaScript, TypeScript, and Node.js. Right now I am focusing on backend fundamentals, databases, code architecture, and learning about artificial intelligence and AI-assisted development workflows.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/jaycosta18/) 
+Based in Aracaju, Brazil. I contribute to community tooling at Instrutores-RCC and work on personal projects that connect clean interfaces with practical backend APIs.
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=JayCost4&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=JayCost4&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=JayCost4&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- [central-do-src](https://github.com/Instrutores-RCC/central-do-src): contributor on a vanilla HTML/CSS/JS and Google Apps Script operations web app with automated Node.js and Python test suites, working on spec standards and Habbo API validation.
+- [music-catalog](https://github.com/JayCost4/music-catalog): REST backend in strict TypeScript, Express 5, and PostgreSQL for organizing and querying a music catalog.
+- Currently studying Node.js, relational databases, software architecture, DevOps basics, and artificial intelligence.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=JayCost4&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## Featured projects
 
----
-[![](https://visitcount.itsvg.in/api?id=JayCost4&icon=0&color=0)](https://visitcount.itsvg.in)
+| Project | What it does | Stack | |
+| --- | --- | --- | --- |
+| [central-do-src](https://github.com/Instrutores-RCC/central-do-src) | Community operations dashboard and workflow automation (contributor: spec templates and Habbo API nick checks) | JavaScript · HTML/CSS · Apps Script · Node.js | ![role](https://img.shields.io/badge/role-contributor-1f6feb?style=flat-square) |
+| [music-catalog](https://github.com/JayCost4/music-catalog) | Music catalog backend API with strict TypeScript and PostgreSQL persistence | TypeScript · Node.js · Express · PostgreSQL | ![status](https://img.shields.io/badge/status-in%20progress-238636?style=flat-square) |
+| [login-page](https://github.com/JayCost4/login-page) | Responsive login interface built with semantic HTML and plain CSS | HTML5 · CSS3 | ![ui](https://img.shields.io/badge/ui-vanilla-6e7681?style=flat-square) |
+| [beecrowd](https://github.com/JayCost4/beecrowd) | Programming logic and algorithm problem solutions | JavaScript | ![practice](https://img.shields.io/badge/practice-algorithms-6e7681?style=flat-square) |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Links
+
+- [LinkedIn](https://www.linkedin.com/in/jaycosta18/)
