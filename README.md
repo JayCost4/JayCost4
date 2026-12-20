@@ -6,7 +6,7 @@ Based in Aracaju, Brazil. I contribute to community tooling at Instrutores-RCC a
 
 - <img src="https://cdn.simpleicons.org/claude/D97757" width="14" height="14" alt="Claude Code" /> **Claude Code & AI coding agents**: learning spec-driven workflows, reusable skills, lifecycle hooks, and reviewing AI-assisted code with automated tests.
 - <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="14" height="14" alt="Node.js" /> **Backend & databases**: studying Node.js, TypeScript, Express, and relational modeling with PostgreSQL.
-- <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="14" height="14" alt="JavaScript" /> **Front-end & community tooling**: building responsive interfaces and contributing PRs with automated checks at [Instrutores-RCC](https://github.com/Instrutores-RCC).
+- <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="14" height="14" alt="JavaScript" /> **Front-end & community tooling**: building responsive interfaces and contributing PRs 
 - <img src="https://cdn.simpleicons.org/git/F05032" width="14" height="14" alt="Git" /> **Engineering fundamentals**: practicing software architecture, Git/PR review workflows, and DevOps basics.
 
 ## Tools & focus
