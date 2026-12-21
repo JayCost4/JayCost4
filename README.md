@@ -5,7 +5,7 @@ I build modern front-end interfaces and full-stack applications using JavaScript
 
 I'm also exploring AI-assisted development with Claude Code, focusing on spec-driven workflows, reusable agent skills, automated testing, and code quality.
 
-Based in Aracaju, Brazil. I contribute to open-source and community projects, including Instrutores-RCC, while developing personal projects that combine intuitive interfaces with practical backend solutions.
+Based in Aracaju, Brazil. I contribute to open-source and community projects, while developing personal projects that combine intuitive interfaces with practical backend solutions.
 
 - <img src="https://cdn.simpleicons.org/claude/D97757" width="14" height="14" alt="Claude Code" /> **AI-assisted development**: exploring Claude Code, spec-driven development, reusable skills, lifecycle hooks, and AI-generated code validation.
 - <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="14" height="14" alt="JavaScript" /> **Front-end development**: building responsive interfaces with JavaScript, React, HTML5, and CSS3.
